@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #108800);
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(141, 43, 43, 0.3);
+    overflow: hidden;
+}
+
+.header {
+    background: linear-gradient(135deg, #006120);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    opacity: 0.9;
+    font-size: 14px;
+}
+
+.formulario-inversion {
+    padding: 30px;
+}
+
+.seccion {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.seccion h2 {
+    color: #798600;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.campo {
+    margin-bottom: 30px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #798600;
+    font-size: 20px;
+}
+
+.campo input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #328a00;
+}
+
+.instrumento {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.instrumento h3 {
+    color: #798600;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.campo-instrumento {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 12px;
+}
+
+.campo-nombre input,
+.campo-porcentaje input,
+.campo-rentabilidad input {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.campo-nombre label,
+.campo-porcentaje label,
+.campo-rentabilidad label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #798600;
+}
+
+.error-mensaje {
+    color: #e74c3c;
+    font-size: 12px;
+    margin-top: 5px;
+    min-height: 20px;
+}
+
+.btn-calcular {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #798600);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin: 20px 0;
+}
+
+.btn-calcular:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-calcular:active {
+    transform: translateY(0);
+}
+
+.area-resultados {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 12px;
+    animation: slideIn 0.5s ease;
+}
+
+.resultado-cliente {
+    background: #f0f0f0;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+.resultados-detalle {
+    margin-bottom: 20px;
+}
+
+.resultados-detalle h3 {
+    color: #1e3c72;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.instrumento-resultado {
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-left: 4px solid #667eea;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.instrumento-resultado strong {
+    color: #1e3c72;
+}
+
+.resultados-finales {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.resultado-item {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.resultado-item strong {
+    color: #1e3c72;
+}
+
+.categoria-portafolio {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.agresivo {
+    background-color: #27ae60;
+    color: white;
+}
+
+.equilibrado {
+    background-color: #3498db;
+    color: white;
+}
+
+.conservador {
+    background-color: #f39c12;
+    color: white;
+}
+
+.riesgo {
+    background-color: #e74c3c;
+    color: white;
+}
+
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+@media (max-width: 600px) {
+    .formulario-inversion {
+        padding: 20px;
+    }
+
+    .campo-instrumento {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .instrumento h3 {
+        margin-bottom: 10px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InvestPro</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>InvestPro</h1>
+            <p>Calculadora de Portafolio de Inversion</p>
+        </header>
+
+        <form id="formularioInversion" class="formulario-inversion">
+
+            <div class="seccion">
+                <h2>Datos del Cliente</h2>
+                <div class="campo">
+                    <label for="nombreCliente">Nombre del Cliente:</label>
+                    <input type="text" id="nombreCliente" name="nombreCliente" placeholder="Ej: Pepe">
+                    <div class="error-mensaje" id="errorNombre"></div>
+                </div>
+
+                <div class="campo">
+                    <label for="capitalTotal">Capital Total a Invertir:</label>
+                    <input type="number" id="capitalTotal" name="capitalTotal" placeholder="Ej: 1000000" step="any">
+                    <div class="error-mensaje" id="errorCapital"></div>
+                </div>
+            </div>
+
+            <div class="seccion">
+                <h2>Instrumentos Financieros</h2>
+
+                <div class="instrumento">
+                    <h3>Instrumento 1</h3>
+                    <div class="campo-instrumento">
+                        <div class="campo-nombre">
+                            <label for="nombreInst1">Nombre:</label>
+                            <input type="text" id="nombreInst1" placeholder="Ej:Instrumento 1">
+                        </div>
+                        <div class="campo-porcentaje">
+                            <label for="porcentaje1">Porcentaje Asignado:</label>
+                            <input type="number" id="porcentaje1" placeholder="0-100" step="any">
+                        </div>
+                        <div class="campo-rentabilidad">
+                            <label for="rentabilidad1">Rentabilidad Anual:</label>
+                            <input type="number" id="rentabilidad1" placeholder="-20 a 50" step="any">
+                        </div>
+                    </div>
+                    <div class="error-mensaje" id="errorInst1"></div>
+                </div>
+
+                <div class="instrumento">
+                    <h3>Instrumento 2</h3>
+                    <div class="campo-instrumento">
+                        <div class="campo-nombre">
+                            <label for="nombreInst2">Nombre:</label>
+                            <input type="text" id="nombreInst2" placeholder="Ej:Instrumento 2">
+                        </div>
+                        <div class="campo-porcentaje">
+                            <label for="porcentaje2">Porcentaje Asignado:</label>
+                            <input type="number" id="porcentaje2" placeholder="0-100" step="any">
+                        </div>
+                        <div class="campo-rentabilidad">
+                            <label for="rentabilidad2">Rentabilidad Anual:</label>
+                            <input type="number" id="rentabilidad2" placeholder="-20 a 50" step="any">
+                        </div>
+                    </div>
+                    <div class="error-mensaje" id="errorInst2"></div>
+                </div>
+
+                <div class="instrumento">
+                    <h3>Instrumento 3</h3>
+                    <div class="campo-instrumento">
+                        <div class="campo-nombre">
+                            <label for="nombreInst3">Nombre:</label>
+                            <input type="text" id="nombreInst3" placeholder="instrumento 3">
+                        </div>
+                        <div class="campo-porcentaje">
+                            <label for="porcentaje3">Porcentaje Asignado:</label>
+                            <input type="number" id="porcentaje3" placeholder="0-100" step="any">
+                        </div>
+                        <div class="campo-rentabilidad">
+                            <label for="rentabilidad3">Rentabilidad Anual:</label>
+                            <input type="number" id="rentabilidad3" placeholder="-20 a 50" step="any">
+                        </div>
+                    </div>
+                    <div class="error-mensaje" id="errorInst3"></div>
+                </div>
+
+                <div class="instrumento">
+                    <h3>Instrumento 4</h3>
+                    <div class="campo-instrumento">
+                        <div class="campo-nombre">
+                            <label for="nombreInst4">Nombre:</label>
+                            <input type="text" id="nombreInst4" placeholder="Ej:Instrumento 4">
+                        </div>
+                        <div class="campo-porcentaje">
+                            <label for="porcentaje4">Porcentaje Asignado:</label>
+                            <input type="number" id="porcentaje4" placeholder="0-100" step="any">
+                        </div>
+                        <div class="campo-rentabilidad">
+                            <label for="rentabilidad4">Rentabilidad Anual:</label>
+                            <input type="number" id="rentabilidad4" placeholder="-20 a 50" step="any">
+                        </div>
+                    </div>
+                    <div class="error-mensaje" id="errorInst4"></div>
+                </div>
+            </div>
+
+            <button type="button" id="btnCalcular" class="btn-calcular">Calcular Portafolio</button>
+
+            <div id="areaResultados" class="area-resultados" style="display: none;">
+                <h2>Resultados del Portafolio</h2>
+                <div id="resultadoCliente" class="resultado-cliente"></div>
+                
+                <div class="resultados-detalle">
+                    <h3>Detalle por Instrumento:</h3>
+                    <div id="detalleInstrumentos"></div>
+                </div>
+
+                <div class="resultados-finales">
+                    <div id="rentabilidadPonderada" class="resultado-item"></div>
+                    <div id="valorFinal" class="resultado-item"></div>
+                    <div id="categoriaPortafolio" class="categoria-portafolio"></div>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
